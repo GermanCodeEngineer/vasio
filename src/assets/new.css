@@ -1,0 +1,48 @@
+:root {
+    --color-main: #222;
+    --color-opposite: #fff;
+
+    --mo0: var(--color-main);
+    --mo10: color-mix(in srgb, var(--color-main) 90%, var(--color-opposite) 10%);
+    --mo20: color-mix(in srgb, var(--color-main) 80%, var(--color-opposite) 20%);
+    --mo30: color-mix(in srgb, var(--color-main) 70%, var(--color-opposite) 30%);
+    --mo40: color-mix(in srgb, var(--color-main) 60%, var(--color-opposite) 40%);
+    --mo50: color-mix(in srgb, var(--color-main) 50%, var(--color-opposite) 50%);
+    --mo60: color-mix(in srgb, var(--color-main) 40%, var(--color-opposite) 60%);
+    --mo70: color-mix(in srgb, var(--color-main) 30%, var(--color-opposite) 70%);
+    --mo80: color-mix(in srgb, var(--color-main) 20%, var(--color-opposite) 80%);
+    --mo90: color-mix(in srgb, var(--color-main) 10%, var(--color-opposite) 90%);
+    --mo100: var(--color-opposite);
+}
+
+html,
+body,
+#app {
+    min-height: 100vh;
+    margin: 0;
+    background: var(--mo0);
+}
+
+body {
+    /*color: var(--color-text);*/
+    background: var(--mo0);
+    transition: color 0.25s, background-color 0.25s;
+    line-height: 1.6;
+    font-family:
+        Inter,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        Oxygen,
+        Ubuntu,
+        Cantarell,
+        "Fira Sans",
+        "Droid Sans",
+        "Helvetica Neue",
+        sans-serif;
+    font-size: 15px;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
