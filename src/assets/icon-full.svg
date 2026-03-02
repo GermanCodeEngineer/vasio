@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" role="img" aria-label="Vasio logo with double note symbol">
+  <!-- Double-note symbol using your provided music.svg path directly -->
+  <g transform="translate(26 44)">
+    <svg viewBox="0 0 32 32" width="92" height="92" color="#eb5e28" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+      <path d="M25 4H10a2.002 2.002 0 0 0-2 2v14.5563A3.9551 3.9551 0 0 0 6 20a4 4 0 1 0 4 4V12h15v8.5562A3.9545 3.9545 0 0 0 23 20a4 4 0 1 0 4 4V6a2.0023 2.0023 0 0 0-2-2zM6 26a2 2 0 1 1 2-2 2.0023 2.0023 0 0 1-2 2zM23 26a2 2 0 1 1 2-2 2.0027 2.0027 0 0 1-2 2zM10 6h15v4H10z" />
+    </svg>
+  </g>
+
+  <!-- Wordmark -->
+  <text
+    x="130"
+    y="126"
+    fill="#403d39"
+    font-family="Segoe UI, Inter, Arial, sans-serif"
+    font-size="96"
+    font-weight="700"
+    letter-spacing="1"
+  >Vasio</text>
+</svg>
